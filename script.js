@@ -105,7 +105,7 @@ function showQuestion() {
   currentQuestion.options.forEach((element) => {
     const button = document.createElement("button");
     button.textContent = element.text;
-    button.classList.add("option-btn");
+    button.classList.add("option-button");
 
     button.dataset.correct = element.correct;
 
@@ -122,7 +122,7 @@ function selectAnswer(event) {
   const selectedButton = event.target;
   const isCorrect = selectedButton.dataset.correct === "true";
 
-  Array.from(optionsContainer).forEach((button) => {
+  Array.from(optionsContainer.children).forEach((button) => {
     if (button.dataset.correct === "true") {
       button.classList.add("correct");
     } else {

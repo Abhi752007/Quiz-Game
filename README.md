@@ -18,8 +18,8 @@ A responsive quiz application built using HTML, CSS, and JavaScript.
 
 ## Screenshot
 
-(Add screenshot here)
+![alt text](<Screenshot 2026-07-16 204402.png>)
 
 ## Live Demo
 
-(Add GitHub Pages link later)
+(https://abhi752007.github.io/Quiz-Game/)

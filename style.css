@@ -89,6 +89,7 @@ button:hover {
   cursor: pointer;
   text-align: left;
   transition: all 0.3s ease;
+  color: black;
 }
 
 .option-button:hover {
